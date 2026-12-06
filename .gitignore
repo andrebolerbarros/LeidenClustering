@@ -1,0 +1,20 @@
+# PBMC 3k raw data — notebook 02 downloads this automatically via
+# sc.datasets.pbmc3k() on first run, so it doesn't need to be committed.
+notebooks/data/
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
